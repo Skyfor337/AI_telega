@@ -315,3 +315,4 @@ https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice
 https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use
 https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion
 https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt
+https://openai.com/index/introducing-gpt-live-1-2
