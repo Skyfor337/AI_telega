@@ -326,3 +326,4 @@ https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-ney
 https://thenextweb.com/news/meta-muse-glimmer-1-5-open-weight-coding-model-single-gpu
 https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up
 https://3dnews.ru/1152894/intsident-v-openai-iiagenti-brosili-rabotu-sochinyali-stihi-zaveli-rebyonka-i-sigrali-svadbu
+https://thenextweb.com/news/openai-pauses-eim1-agents
