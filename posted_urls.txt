@@ -325,3 +325,4 @@ https://www.ixbt.com/news/2026/12/20/so-skorostiu-legendarnoi-nvidia-gtx-10-rtx-
 https://3dnews.ru/1152881/mask-stavit-vipusk-grok-na-konveyer-na-podhode-tri-neyroseti-s-17-18-i-36-trln-parametrov
 https://thenextweb.com/news/meta-muse-glimmer-1-5-open-weight-coding-model-single-gpu
 https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up
+https://3dnews.ru/1152894/intsident-v-openai-iiagenti-brosili-rabotu-sochinyali-stihi-zaveli-rebyonka-i-sigrali-svadbu
