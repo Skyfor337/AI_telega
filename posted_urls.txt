@@ -338,3 +338,4 @@ https://thenextweb.com/news/waymo-7000-robotaxis-15-us-cities-2026-review
 https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer
 https://3dnews.ru/1153045/neuralink-gotova-nemedlenno-vozvrashchat-zrenie-lyudyam-s-pomoshchyu-mozgovih-implantovblindsight-no-regulyator-ne-speshit-razreshat
 https://3dnews.ru/1153065/avtonomniy-ii-postavil-vzlom-na-potok-cloudflare-poluchila-na-3000-bolshe-obrashcheniy-izza-kiberatak
+https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects
